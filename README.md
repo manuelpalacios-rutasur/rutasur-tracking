@@ -33,7 +33,7 @@ fastapi dev main.py              # levanta la API en http://127.0.0.1:8000 (docu
 ```
 
 ## Estructura
-
+## fuente ManuelPalaciosssss
 ```text
 main.py              la API (FastAPI)
 datos/envios.json    envíos de ejemplo
